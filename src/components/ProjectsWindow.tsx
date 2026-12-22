@@ -12,7 +12,7 @@ const ProjectsWindow: React.FC = () => {
       technologies: ['React', 'TypeScript', 'Firebase', 'Gemini API', 'Tailwind CSS', 'Vercel'],
       status: 'Production',
       url: 'https://class-connect-red.vercel.app/',
-      github: 'https://github.com/ganondorofu/ClassConnect',
+      github: 'https://github.com/komeniki/ClassConnect',
   icon: 'project-school',
   color: 'bg-blue-500'
     },
@@ -24,7 +24,7 @@ const ProjectsWindow: React.FC = () => {
       details: 'Spresenseを使用した小型衛星模擬システム。飛行データの記録、動画撮影、BLE通信による位置探索機能を実装。',
       technologies: ['C++', 'Spresense', 'BLE', 'センサー制御'],
       status: 'Completed',
-      github: 'https://github.com/ganondorofu/stem_rocket_project',
+      github: 'https://github.com/komeniki/stem_rocket_project',
   icon: 'project-cansat',
   color: 'bg-red-500'
     },
@@ -58,7 +58,7 @@ const ProjectsWindow: React.FC = () => {
       details: 'TypeScriptで開発されたDiscordボット。部活動の情報共有や自動化機能を提供。',
       technologies: ['TypeScript', 'Discord.js', 'Node.js'],
       status: 'Active',
-      github: 'https://github.com/ganondorofu/stem_Bot',
+      github: 'https://github.com/komeniki/stem_Bot',
   icon: 'project-bot',
   color: 'bg-indigo-500'
     },
@@ -70,7 +70,7 @@ const ProjectsWindow: React.FC = () => {
       details: 'C#で開発されたWindows用クリップボード拡張ツール。履歴管理と効率的なコピペ作業をサポート。',
       technologies: ['C#', 'WPF', '.NET'],
       status: 'Completed',
-      github: 'https://github.com/ganondorofu/portableClipboard',
+      github: 'https://github.com/komeniki/portableClipboard',
   icon: 'project-clipboard',
   color: 'bg-orange-500'
     },
@@ -82,7 +82,7 @@ const ProjectsWindow: React.FC = () => {
       details: 'Unityで制作した複数のミニゲームをまとめた展示サイト。WebGLビルドのデモ、リポジトリ、遊び方の説明を掲載。',
       technologies: ['Unity', 'C#', 'WebGL', 'GitHub'],
       status: 'Active',
-      github: 'https://github.com/ganondorofu/STEM_Arcade',
+      github: 'https://github.com/komeniki/STEM_Arcade',
   icon: 'project-monitor',
   color: 'bg-yellow-500'
     }

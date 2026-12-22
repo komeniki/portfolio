@@ -72,7 +72,7 @@ const ContactWindow = () => {
                   <strong>Email:</strong> ganondorofu3143@outlook.com
                 </p>
                 <p style={{ color: '#d1d5db', marginBottom: 8 }}>
-                  <strong>GitHub:</strong> <a href="https://github.com/ganondorofu" target="_blank" rel="noopener noreferrer" style={{ color: '#60a5fa' }}>@ganondorofu</a>
+                  <strong>GitHub:</strong> <a href="https://github.com/komeniki" target="_blank" rel="noopener noreferrer" style={{ color: '#60a5fa' }}>@komeniki</a>
                 </p>
                 <p style={{ color: '#9ca3af', fontSize: 14 }}>
                   技術的な質問や共同プロジェクトのお誘いなど、お気軽にどうぞ！
